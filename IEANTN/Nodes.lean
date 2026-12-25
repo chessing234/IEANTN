@@ -94,6 +94,7 @@ import IEANTN.Nodes.HelfgottPlatt2013.v2.Examples
 import IEANTN.Nodes.HelfgottTernary.v1.Challenge
 import IEANTN.Nodes.Hiary2016.v1.Challenge
 import IEANTN.Nodes.HiaryPatelYang.v1.Challenge
+import IEANTN.Nodes.HiaryPatelYang.v1.Examples
 import IEANTN.Nodes.Ingham1940.v1.Challenge
 import IEANTN.Nodes.JohnstonYang.v1.Tables
 import IEANTN.Nodes.JohnstonYang.v1.Challenge
