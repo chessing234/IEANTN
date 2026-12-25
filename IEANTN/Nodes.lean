@@ -99,6 +99,7 @@ import IEANTN.Nodes.JohnstonYang.v1.Tables
 import IEANTN.Nodes.JohnstonYang.v1.Challenge
 import IEANTN.Nodes.KLN.v1.Challenge
 import IEANTN.Nodes.Kadiri2005.v1.Challenge
+import IEANTN.Nodes.Kadiri2005.v1.Examples
 import IEANTN.Nodes.KadiriLumley.v1.Challenge
 import IEANTN.Nodes.KadiriLumley.v2.Challenge
 import IEANTN.Nodes.KadiriLumley.v2.Examples
